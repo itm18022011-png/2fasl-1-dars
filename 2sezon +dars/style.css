@@ -1,0 +1,120 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.olma {
+    width: 550px;
+    height: 600px;
+    border: 2px solid #DEDBDB;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 50px;
+    padding: 65px;
+}
+
+
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+a {
+    color: red;
+}
+
+nav {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mar {
+    color: #0E0D5D;
+    font-size: 59px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.class {
+    margin-top: 20px;
+    background-color: #F5F5F5;
+    display: flex;
+    padding: 8px 11px;
+    justify-content: space-between;
+    border-radius: 15px;
+}
+
+.class .item {
+    width: 45%;
+    /* background: red; */
+    padding: 10px;
+
+}
+
+.class .active {
+    background-color: white;
+    border-radius: 5px;
+}
+
+input {
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding: 16px;
+    width: 96%;
+    margin-top: 39px;
+    padding: left 100px;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+
+}
+
+.qr-button {
+    background-color: transparent;
+    color: #000000A3;
+    border: none;
+    width: 242px;
+    height: 33px;
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-left: auto;
+}
+
+
+
+
+.right {
+    display: flex;
+    justify-content: right;
+    color: white;
+}
+
+
+.right button {
+    color: #fff;
+    background-color: #F69E86;
+
+    border: none;
+    width: 202px;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
